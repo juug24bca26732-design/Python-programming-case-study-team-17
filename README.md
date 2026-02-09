@@ -1,1 +1,10 @@
 # Python-programming-case-study
+
+USN:24BCAR0634
+    24BCAR0480
+    24BCAR0496
+    24BCAR0510
+Name:DEERAJ GOWDA M
+    PREM KUMAR K
+    SAMEEKSHA
+    SNEHA
