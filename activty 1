@@ -1,0 +1,138 @@
+**Python Programming Tasks:**
+Case Study Title:Shopping cart total (Total = sum of item prices) Login attempts validation Print the even numbers Character count function
+USN:24BCAR0634
+    24BCAR0480
+    24BCAR0496
+    24BCAR0510
+Name:DEERAJ GOWDA M
+    PREM KUMAR K
+    SAMEEKSHA
+    SNEHA
+Algorithm:
+1)shopping cart total:-
+
+Step1: Start
+step2: Initialse total=0
+       To insert the no. of items read the number of items as n
+step3: read the item price
+step 4: calculate total by using formula
+step 5:print the total
+
+2) login attempts validation
+
+step 1: Start
+
+step 2: Set correct username and password
+
+step 3: Set maximum_attempts = 3
+
+step 4: Initialize the attempts = 0
+
+step 5: While (attempts < max_attempts):
+
+           Read the entered username and password given by the user
+
+           If correct  = print "Login successful" and stop
+
+           Else = increase the attempts
+
+step 6: If attempt reach the max limit = print "Account locked"
+
+step 7: Stop
+
+3) print even numbers
+
+step 1: Start
+
+step 2: Read a number n
+
+step 3: Loop from 1 to n
+
+           If number%2 = 0 
+            print("number is even")
+        else
+            print("number is odd")
+step 4: Stop
+
+4) character count function
+
+step 1: Start
+
+step 2: Read a string
+
+step 3: Initialize count = 0
+
+            for char in msg:
+
+            count 	
+
+step 4: Print count
+
+step 5: Stop
+
+
+
+
+
+
+
+Code:
+1)total = 0
+n = int(input("5 "))
+
+for i in range(5):
+    price = float(input("1000 "))
+    total = total + price
+
+print(total)
+
+2)correct_username = "prem"
+correct_password = "5454"
+attempts = 0
+
+while attempts < 2:
+    user = input username
+    pwd = input password
+
+    if user == correct_username and pwd == correct_password:
+        print "Login successful"
+        break
+    else:
+        attempts = attempts + 1
+
+if attempts == 2:
+    print "Account locked"
+
+3)n = 3
+
+for i in 1-n:
+    if i % 2 == 0:
+        print i
+        
+4)text = input("shampoo")
+count = 0
+
+for char in text:
+    count = count + 1
+
+print(count)
+
+
+
+
+
+
+
+
+Output:
+1)n = 3
+prices = 10, 20, 30
+
+2)Username: prem
+Password: 5454
+login succesfull
+
+3)n=3
+2
+
+4)6
